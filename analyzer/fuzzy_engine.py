@@ -12,7 +12,7 @@ ph_range = np.arange(0, 14.01, 0.01)
 
 turbidity_range = np.arange(0, 7.01, 0.01)
 
-solids_range = np.arange(0, 65001, 10)
+solids_range = np.arange(0, 65001, 10)  
 
 quality_range = np.arange(0, 101, 1)
 
