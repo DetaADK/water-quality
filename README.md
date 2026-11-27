@@ -65,22 +65,34 @@ Evaluasi dilakukan menggunakan pembagian dataset dengan rasio 80:20 dan `random_
 
 Hasil evaluasi menunjukkan bahwa model masih memiliki performa yang terbatas dalam memprediksi kelayakan air berdasarkan label dataset. Oleh karena itu, model masih memerlukan pengembangan lebih lanjut, terutama pada penyempurnaan membership function, rule base, dan threshold klasifikasi.
 
-## Cara Menjalankan
+## Cara Mengakses Aplikasi
 
-### 1. Clone Repository
+Terdapat dua cara untuk mengakses aplikasi Water Quality:
+
+### 1. Akses Melalui Website
+
+Aplikasi dapat diakses secara langsung melalui browser tanpa perlu melakukan instalasi atau konfigurasi lingkungan lokal.
+
+**Link Aplikasi:** https://water-quality-lemon.vercel.app/
+
+### 2. Clone Repository (Lokal)
+
+Jika ingin menjalankan aplikasi secara lokal, ikuti langkah-langkah berikut.
+
+**1. Clone Repository**
 
 ```bash
 git clone https://github.com/DetaADK/water-quality.git
 cd water-quality
 ```
 
-### 2. Membuat Virtual Environment
+**2. Membuat Virtual Environment**
 
 ```bash
 python3 -m venv .venv
 ```
 
-### 3. Mengaktifkan Virtual Environment
+**3. Mengaktifkan Virtual Environment**
 
 Linux / Ubuntu:
 
@@ -88,38 +100,40 @@ Linux / Ubuntu:
 source .venv/bin/activate
 ```
 
-### 4. Menginstal Dependencies
+**4. Menginstal Dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Menjalankan Migrasi Database
+**5. Menjalankan Migrasi Database**
 
 ```bash
 python manage.py migrate
 ```
 
-### 6. Menjalankan Aplikasi
+**6. Menjalankan Aplikasi**
 
 ```bash
 python manage.py runserver
 ```
 
-Aplikasi dapat diakses melalui:
+Aplikasi dapat diakses melalui browser pada alamat:
 
+```text
 http://127.0.0.1:8000/
+```
 
 ## Fitur Aplikasi
 
 - **Manual Prediction** — melakukan prediksi kualitas air berdasarkan input parameter pH, Turbidity, dan Solids.
-- **Dataset Evaluation** — melakukan evaluasi model menggunakan dataset serta menampilkan hasil prediksi dan perbandingan terhadap label aktual.
+- **Dataset Evaluation** — melakukan evaluasi sistem menggunakan dataset serta menampilkan hasil prediksi dan perbandingan terhadap label aktual.
 - **Evaluation Metrics** — menampilkan hasil evaluasi berupa Accuracy, Precision, Recall, F1-Score, dan Confusion Matrix.
 
 ## Refleksi Singkat
 
-Proyek ini memberikan pemahaman mengenai penerapan Fuzzy Logic Mamdani dalam sistem prediksi berbasis web, mulai dari pengolahan dataset, pembentukan membership function, penyusunan rule base, proses inferensi, hingga evaluasi model.
+Proyek ini memberikan pemahaman mengenai penerapan Fuzzy Logic Mamdani dalam sistem prediksi berbasis web, mulai dari pengolahan dataset, pembentukan membership function, penyusunan rule base, proses inferensi, hingga evaluasi sistem.
 
-Hasil evaluasi menunjukkan bahwa penerapan fuzzy logic masih memiliki keterbatasan dalam menghasilkan prediksi yang sesuai dengan label aktual dataset. Hal ini menjadi bahan pengembangan selanjutnya untuk meningkatkan kualitas aturan fuzzy dan akurasi klasifikasi.
+Hasil evaluasi menunjukkan bahwa penerapan Fuzzy Logic masih memiliki keterbatasan dalam menghasilkan prediksi yang sesuai dengan label aktual dataset. Hal ini menjadi bahan pengembangan selanjutnya untuk meningkatkan kualitas aturan fuzzy dan performa klasifikasi.
 
 Sistem ini merupakan prototype penelitian dan tidak dapat digunakan sebagai pengganti pengujian kualitas air secara laboratoris.
